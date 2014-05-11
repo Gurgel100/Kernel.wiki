@@ -4,6 +4,8 @@ Actual I'm implementing drivers in the os.
 ## Informations
 * Architecture: X86_64
 * Used compiler: GNU C Compiler (gcc)
+* Language: Assembler, C
+* Binary format: ELF
 ## Features
 * Monolithic Kernel
 * Memory Management

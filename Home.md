@@ -11,8 +11,11 @@ Actual I'm implementing drivers in the os.
 * Memory Management
 * PCI device support
 * ATA device support
+* AHCI device support
 * ELF loader
 * Virtual Filesystem
+* Multitasking
+* Multithreading
 
 ### Supportet filesystems
 * ISO9660
